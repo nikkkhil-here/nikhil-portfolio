@@ -7,11 +7,11 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative scroll-mt-20 overflow-hidden border-t border-line py-24 sm:py-32"
+      className="relative scroll-mt-20 overflow-hidden border-t border-line py-16 sm:py-24 lg:py-32"
     >
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute inset-0 bg-grid opacity-25 [mask-image:radial-gradient(ellipse_60%_60%_at_50%_100%,black,transparent)]" />
-        <div className="absolute -bottom-40 left-1/2 h-[420px] w-[680px] -translate-x-1/2 rounded-full bg-accent/[0.08] blur-[140px]" />
+        <div className="absolute inset-0 bg-grid opacity-40 [mask-image:radial-gradient(ellipse_60%_60%_at_50%_100%,black,transparent)]" />
+        <div className="absolute -bottom-40 left-1/2 h-[420px] w-[680px] -translate-x-1/2 rounded-full bg-wine/30 blur-[140px]" />
       </div>
 
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
@@ -28,20 +28,20 @@ export default function Contact() {
             open.
           </p>
 
-          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <div className="mt-8 flex w-full flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-center">
             <a
               href={`mailto:${site.email}`}
-              className="group inline-flex items-center gap-2.5 rounded-full bg-accent px-6 py-3.5 text-sm font-semibold text-black transition-all hover:bg-[#d6ff74] hover:shadow-[0_0_36px_-6px_rgba(200,245,95,0.5)]"
+              className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-4 py-3.5 text-[13px] font-semibold text-accent-ink transition-all hover:bg-accent-hover hover:shadow-[0_0_36px_-6px_rgba(217,74,100,0.55)] sm:w-auto sm:gap-2.5 sm:px-6 sm:text-sm"
             >
-              <Mail className="h-4 w-4" />
-              {site.email}
-              <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              <Mail className="h-4 w-4 shrink-0" />
+              <span className="break-all">{site.email}</span>
+              <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
             <CopyEmail />
           </div>
         </Reveal>
 
-        <Reveal delay={120} className="mx-auto mt-12 grid max-w-4xl gap-4 sm:grid-cols-3">
+        <Reveal delay={120} className="mx-auto mt-10 grid max-w-4xl gap-4 sm:mt-12 sm:grid-cols-3">
           <a
             href={site.github}
             target="_blank"

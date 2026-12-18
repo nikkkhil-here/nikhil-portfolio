@@ -198,26 +198,6 @@ export function LinkedIn(props: IconProps) {
   );
 }
 
-export function Car(props: IconProps) {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={1.8}
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-      {...props}
-    >
-      <path d="M4 16v-3.2c0-.6.2-1.1.6-1.5l1.9-2.4A2.5 2.5 0 0 1 8.4 8h7.2c.7 0 1.4.3 1.9.9l1.9 2.4c.4.4.6.9.6 1.5V16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z" />
-      <path d="M4 13h16" />
-      <circle cx="7.5" cy="17.5" r="1.5" />
-      <circle cx="16.5" cy="17.5" r="1.5" />
-    </svg>
-  );
-}
-
 export function Sparkles(props: IconProps) {
   return (
     <svg

@@ -19,9 +19,9 @@ const education = [
 
 export default function About() {
   return (
-    <section id="about" className="relative scroll-mt-20 border-t border-line py-24 sm:py-32">
+    <section id="about" className="relative scroll-mt-20 border-t border-line py-16 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <div className="grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+        <div className="grid gap-10 sm:gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
           <Reveal>
             <SectionHeading
               index="02"
@@ -57,7 +57,7 @@ export default function About() {
           </Reveal>
 
           <Reveal delay={100} className="space-y-5">
-            <div className="rounded-2xl border border-line bg-panel p-6 sm:p-7">
+            <div className="rounded-2xl border border-line bg-panel p-5 sm:p-7">
               <div className="flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-500">
                 <GraduationCap className="h-4 w-4 text-accent" />
                 Education
@@ -81,26 +81,26 @@ export default function About() {
               </ul>
             </div>
 
-            <div className="grid gap-5 sm:grid-cols-2">
-              <div className="rounded-2xl border border-line bg-panel p-6">
-                <div className="flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-500">
-                  <MapPin className="h-4 w-4 text-accent" />
+            <div className="grid grid-cols-2 gap-4 sm:gap-5">
+              <div className="rounded-2xl border border-line bg-panel p-4 sm:p-6">
+                <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-500 sm:gap-2.5 sm:text-[11px] sm:tracking-[0.2em]">
+                  <MapPin className="h-4 w-4 shrink-0 text-accent" />
                   Based in
                 </div>
-                <p className="mt-3 text-sm font-medium text-white">Vadodara, Gujarat</p>
-                <p className="mt-0.5 text-sm text-zinc-400">India</p>
+                <p className="mt-3 text-[13px] font-medium text-white sm:text-sm">Vadodara, Gujarat</p>
+                <p className="mt-0.5 text-[13px] text-zinc-400 sm:text-sm">India</p>
               </div>
-              <div className="rounded-2xl border border-line bg-panel p-6">
-                <div className="flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-500">
+              <div className="rounded-2xl border border-line bg-panel p-4 sm:p-6">
+                <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-500 sm:gap-2.5 sm:text-[11px] sm:tracking-[0.2em]">
                   <span className="font-mono text-sm font-semibold text-accent">Aa</span>
                   Languages
                 </div>
-                <p className="mt-3 text-sm font-medium text-white">English · Hindi</p>
-                <p className="mt-0.5 text-sm text-zinc-400">Gujarati · Malayalam</p>
+                <p className="mt-3 text-[13px] font-medium text-white sm:text-sm">English · Hindi</p>
+                <p className="mt-0.5 text-[13px] text-zinc-400 sm:text-sm">Gujarati · Malayalam</p>
               </div>
             </div>
 
-            <div className="rounded-2xl border border-line bg-panel p-6 sm:p-7">
+            <div className="rounded-2xl border border-line bg-panel p-5 sm:p-7">
               <div className="flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-500">
                 <Users className="h-4 w-4 text-accent" />
                 Leadership

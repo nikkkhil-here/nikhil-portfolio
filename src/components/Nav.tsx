@@ -43,7 +43,7 @@ export default function Nav() {
         aria-label="Primary"
       >
         <a href="#top" className="group flex items-center gap-3" onClick={() => setOpen(false)}>
-          <span className="grid h-9 w-9 place-items-center rounded-lg bg-accent font-display text-base font-bold text-black transition-transform duration-300 group-hover:-rotate-6">
+          <span className="grid h-9 w-9 place-items-center rounded-lg bg-accent font-display text-base font-bold text-accent-ink transition-transform duration-300 group-hover:-rotate-6">
             N
           </span>
           <span className="font-display text-[15px] font-semibold tracking-tight text-white">
@@ -81,7 +81,7 @@ export default function Nav() {
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Close menu" : "Open menu"}
-          className="grid h-10 w-10 place-items-center rounded-lg border border-white/10 text-zinc-200 transition-colors hover:border-white/25 md:hidden"
+          className="grid h-11 w-11 place-items-center rounded-xl border border-white/10 text-zinc-200 transition-colors active:bg-white/[0.06] md:hidden"
         >
           {open ? <Close className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -90,7 +90,7 @@ export default function Nav() {
       {open ? (
         <div
           id="mobile-menu"
-          className="border-t border-line bg-night/95 px-5 pb-8 pt-4 backdrop-blur-xl md:hidden"
+          className="max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-t border-line bg-night/95 px-5 pb-8 pt-4 backdrop-blur-xl md:hidden"
         >
           <ul className="flex flex-col">
             {links.map((link) => (
@@ -110,7 +110,7 @@ export default function Nav() {
             href={site.resume}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-5 py-3 text-sm font-semibold text-black"
+            className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-5 py-3.5 text-sm font-semibold text-accent-ink"
           >
             View Résumé
             <ArrowUpRight className="h-4 w-4" />

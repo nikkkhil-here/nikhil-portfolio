@@ -27,10 +27,10 @@ const adopting = ["React.js", "Next.js", "Tailwind CSS"];
 
 export default function Stack() {
   return (
-    <section id="stack" className="relative scroll-mt-20 border-t border-line py-24 sm:py-32">
+    <section id="stack" className="relative scroll-mt-20 border-t border-line py-16 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div className="flex flex-col gap-5 sm:gap-6 lg:flex-row lg:items-end lg:justify-between">
             <SectionHeading
               index="03"
               label="Toolkit"
@@ -47,10 +47,10 @@ export default function Stack() {
           </div>
         </Reveal>
 
-        <div className="mt-12 grid gap-5 md:grid-cols-2">
+        <div className="mt-8 grid gap-4 sm:mt-12 sm:gap-5 md:grid-cols-2">
           {groups.map((group, i) => (
             <Reveal key={group.no} delay={i * 70} className="h-full">
-              <div className="group h-full rounded-2xl border border-line bg-panel p-6 transition-colors duration-300 hover:border-white/20 sm:p-7">
+              <div className="group h-full rounded-2xl border border-line bg-panel p-5 transition-colors duration-300 hover:border-accent/30 sm:p-7">
                 <div className="flex items-center gap-3">
                   <span className="font-mono text-xs text-accent">{group.no}</span>
                   <span className="h-px w-6 bg-white/15" />
@@ -74,7 +74,7 @@ export default function Stack() {
         </div>
 
         <Reveal delay={120}>
-          <div className="mt-5 flex flex-col gap-4 rounded-2xl border border-accent/20 bg-accent/[0.05] p-6 sm:flex-row sm:items-center sm:justify-between sm:p-7">
+          <div className="mt-4 flex flex-col gap-4 rounded-2xl border border-accent/25 bg-accent/[0.07] p-5 sm:mt-5 sm:flex-row sm:items-center sm:justify-between sm:p-7">
             <div>
               <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-accent">
                 Currently adopting

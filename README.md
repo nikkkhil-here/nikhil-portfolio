@@ -44,3 +44,5 @@ The project is ready for [Vercel](https://vercel.com):
 
 - Contact details come from the verified CV (`Nikhil_Nandakumar_CV.pdf`). Phone number is intentionally not shown publicly.
 - Fonts are loaded through `next/font/google` (Space Grotesk, Inter, JetBrains Mono).
+- Palette: **Burgundy Noir** — deep wine-black base (`#070204`), panels `#100609`, claret accent (`#d94a64`), semantic status badges (green / sky / amber). Tokens live in `src/app/globals.css`.
+- Live deployment: [nikhil-portfolio-blue.vercel.app](https://nikhil-portfolio-blue.vercel.app)

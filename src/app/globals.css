@@ -5,28 +5,35 @@
   --font-display: var(--font-space-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --color-night: #07070a;
-  --color-panel: #0c0c12;
-  --color-panel-2: #12121a;
-  --color-line: rgba(255, 255, 255, 0.08);
-  --color-mute: #8f8f9b;
-  --color-accent: #c8f55f;
-  --color-accent-dim: #9fcc3a;
+  --color-night: #070204;
+  --color-panel: #100609;
+  --color-panel-2: #190a0f;
+  --color-line: rgba(244, 114, 140, 0.13);
+  --color-mute: #a08890;
+  --color-accent: #d94a64;
+  --color-accent-hover: #ea657e;
+  --color-accent-ink: #1a050a;
+  --color-wine: #9f1239;
 }
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
   background-color: var(--color-night);
-  color: #f4f4f5;
+  color: #fbf1f3;
   font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
 }
 
 ::selection {
   background: var(--color-accent);
-  color: #07070a;
+  color: var(--color-accent-ink);
 }
 
 ::-webkit-scrollbar {
@@ -34,22 +41,22 @@ body {
   height: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #07070a;
+  background: #070204;
 }
 ::-webkit-scrollbar-thumb {
-  background: #23232c;
+  background: #2c131a;
   border-radius: 999px;
-  border: 2px solid #07070a;
+  border: 2px solid #070204;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #34343f;
+  background: #43202b;
 }
 
 /* Decorative grid used behind hero & contact */
 .bg-grid {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+    linear-gradient(to right, rgba(244, 114, 140, 0.075) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 114, 140, 0.075) 1px, transparent 1px);
   background-size: 56px 56px;
 }
 
